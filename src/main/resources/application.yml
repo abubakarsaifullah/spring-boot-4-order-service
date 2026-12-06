@@ -11,6 +11,9 @@ spring:
       ddl-auto: validate
   jackson:
     time-zone: UTC
+  mvc:
+    problemdetails:
+      enabled: true
 
 management:
   endpoints:
